@@ -7432,5 +7432,266 @@
     "berth_hours": 0.0,
     "arrival": "2026-10-31T23:54:20.346450+00:00",
     "departure": "2026-11-01T03:52:20.668445+00:00"
+  },
+  {
+    "vessel": "CHALLAH",
+    "agent": "COMANAV",
+    "port": "Laâyoune",
+    "anchorage_hours": 25.3,
+    "berth_hours": 27.8,
+    "arrival": "2026-10-26T12:05:47.390293+00:00",
+    "departure": "2026-11-01T21:18:07.436003+00:00"
+  },
+  {
+    "vessel": "VASILIY FILIPPOV",
+    "agent": "SOTRANOS",
+    "port": "Dakhla",
+    "anchorage_hours": 74.2,
+    "berth_hours": 0.0,
+    "arrival": "2026-10-26T18:45:52.282017+00:00",
+    "departure": "2026-11-01T21:18:07.436003+00:00"
+  },
+  {
+    "vessel": "APOLO ED",
+    "agent": "COMANAV",
+    "port": "Laâyoune",
+    "anchorage_hours": 48.3,
+    "berth_hours": 66.3,
+    "arrival": "2026-10-28T20:25:44.549794+00:00",
+    "departure": "2026-11-04T15:37:47.259681+00:00"
+  },
+  {
+    "vessel": "APOLO ED",
+    "agent": "COMANAV",
+    "port": "Laâyoune",
+    "anchorage_hours": 0.0,
+    "berth_hours": 0.0,
+    "arrival": "2026-11-04T15:37:47.259681+00:00",
+    "departure": "2026-11-04T21:40:27.873041+00:00"
+  },
+  {
+    "vessel": "RIX ONYX",
+    "agent": "SOCONAV",
+    "port": "Laâyoune",
+    "anchorage_hours": 0.0,
+    "berth_hours": 16.5,
+    "arrival": "2026-11-07T02:59:21.409662+00:00",
+    "departure": "2026-11-11T09:40:53.652430+00:00"
+  },
+  {
+    "vessel": "AMAZONE",
+    "agent": "COMANAV",
+    "port": "Dakhla",
+    "anchorage_hours": 0.0,
+    "berth_hours": 0.0,
+    "arrival": "2026-11-09T18:09:23.231728+00:00",
+    "departure": "2026-11-11T17:38:24.948377+00:00"
+  },
+  {
+    "vessel": "RIX ONYX",
+    "agent": "SOCONAV",
+    "port": "Laâyoune",
+    "anchorage_hours": 0.0,
+    "berth_hours": 0.0,
+    "arrival": "2026-11-11T09:40:53.652430+00:00",
+    "departure": "2026-11-11T17:38:24.948377+00:00"
+  },
+  {
+    "vessel": "AMAZONE",
+    "agent": "COMANAV",
+    "port": "Dakhla",
+    "anchorage_hours": 0.0,
+    "berth_hours": 0.0,
+    "arrival": "2026-11-11T17:38:24.948377+00:00",
+    "departure": "2026-11-11T23:56:45.951810+00:00"
+  },
+  {
+    "vessel": "RIX ONYX",
+    "agent": "SOCONAV",
+    "port": "Laâyoune",
+    "anchorage_hours": 0.0,
+    "berth_hours": 0.0,
+    "arrival": "2026-11-11T17:38:24.948377+00:00",
+    "departure": "2026-11-11T23:56:45.951810+00:00"
+  },
+  {
+    "vessel": "HOPTERIX",
+    "agent": "GLOBE MARINE",
+    "port": "Laâyoune",
+    "anchorage_hours": 118.0,
+    "berth_hours": 285.7,
+    "arrival": "2026-10-21T16:00:51.891897+00:00",
+    "departure": "2026-11-12T14:29:48.197686+00:00"
+  },
+  {
+    "vessel": "HOPTERIX",
+    "agent": "GLOBE MARINE",
+    "port": "Laâyoune",
+    "anchorage_hours": 0.0,
+    "berth_hours": 0.0,
+    "arrival": "2026-11-12T14:29:48.197686+00:00",
+    "departure": "2026-11-12T21:32:32.187312+00:00"
+  },
+  {
+    "vessel": "APOLO ED",
+    "agent": "COMANAV",
+    "port": "Laâyoune",
+    "anchorage_hours": 141.1,
+    "berth_hours": 50.6,
+    "arrival": "2026-11-04T21:40:27.873041+00:00",
+    "departure": "2026-11-15T20:05:09.568368+00:00"
+  },
+  {
+    "vessel": "APOLO ED",
+    "agent": "COMANAV",
+    "port": "Laâyoune",
+    "anchorage_hours": 0.0,
+    "berth_hours": 0.0,
+    "arrival": "2026-11-15T20:05:09.568368+00:00",
+    "departure": "2026-11-16T00:07:56.306241+00:00"
+  },
+  {
+    "vessel": "CHALLAH",
+    "agent": "SOCONAV",
+    "port": "Laâyoune",
+    "anchorage_hours": 150.0,
+    "berth_hours": 41.9,
+    "arrival": "2026-11-04T21:40:27.873041+00:00",
+    "departure": "2026-11-17T18:03:20.501800+00:00"
+  },
+  {
+    "vessel": "HEBRIDEAN SKY",
+    "agent": "COMANAV",
+    "port": "Laâyoune",
+    "anchorage_hours": 0.0,
+    "berth_hours": 0.0,
+    "arrival": "2026-11-13T17:27:32.513784+00:00",
+    "departure": "2026-11-18T17:44:08.473577+00:00"
+  },
+  {
+    "vessel": "HEBRIDEAN SKY",
+    "agent": "COMANAV",
+    "port": "Laâyoune",
+    "anchorage_hours": 0.0,
+    "berth_hours": 0.0,
+    "arrival": "2026-11-18T17:44:08.473577+00:00",
+    "departure": "2026-11-18T23:47:38.209244+00:00"
+  },
+  {
+    "vessel": "PANAREA MM1",
+    "agent": "SOCONAV",
+    "port": "Laâyoune",
+    "anchorage_hours": 0.0,
+    "berth_hours": 29.0,
+    "arrival": "2026-11-12T05:49:42.531215+00:00",
+    "departure": "2026-11-19T22:42:45.265513+00:00"
+  },
+  {
+    "vessel": "HEBRIDEAN SKY",
+    "agent": "COMANAV",
+    "port": "Dakhla",
+    "anchorage_hours": 0.0,
+    "berth_hours": 0.0,
+    "arrival": "2026-11-16T16:53:41.961230+00:00",
+    "departure": "2026-11-19T22:42:45.265513+00:00"
+  },
+  {
+    "vessel": "MAYOURY",
+    "agent": "SOCONAV",
+    "port": "Laâyoune",
+    "anchorage_hours": 9.5,
+    "berth_hours": 21.4,
+    "arrival": "2026-11-14T02:51:57.445999+00:00",
+    "departure": "2026-11-20T12:25:03.318954+00:00"
+  },
+  {
+    "vessel": "RIX ONYX",
+    "agent": "SOCONAV",
+    "port": "Laâyoune",
+    "anchorage_hours": 0.0,
+    "berth_hours": 21.4,
+    "arrival": "2026-11-15T00:37:21.992841+00:00",
+    "departure": "2026-11-20T12:25:03.318954+00:00"
+  },
+  {
+    "vessel": "MAYOURY",
+    "agent": "SOCONAV",
+    "port": "Laâyoune",
+    "anchorage_hours": 0.0,
+    "berth_hours": 0.0,
+    "arrival": "2026-11-20T12:25:03.318954+00:00",
+    "departure": "2026-11-20T20:37:32.228675+00:00"
+  },
+  {
+    "vessel": "RIX ONYX",
+    "agent": "SOCONAV",
+    "port": "Laâyoune",
+    "anchorage_hours": 0.0,
+    "berth_hours": 0.0,
+    "arrival": "2026-11-20T12:25:03.318954+00:00",
+    "departure": "2026-11-20T20:37:32.228675+00:00"
+  },
+  {
+    "vessel": "MAYOURY",
+    "agent": "SOCONAV SARL",
+    "port": "Dakhla",
+    "anchorage_hours": 44.6,
+    "berth_hours": 0.0,
+    "arrival": "2026-11-19T15:03:55.315125+00:00",
+    "departure": "2026-11-23T13:27:55.595574+00:00"
+  },
+  {
+    "vessel": "RIX ONYX",
+    "agent": "SOCONAV",
+    "port": "Laâyoune",
+    "anchorage_hours": 0.0,
+    "berth_hours": 26.0,
+    "arrival": "2026-11-22T22:39:34.422804+00:00",
+    "departure": "2026-11-25T23:26:50.340544+00:00"
+  },
+  {
+    "vessel": "SUURHUSEN.S",
+    "agent": "GLOBE MARINE",
+    "port": "Laâyoune",
+    "anchorage_hours": 44.6,
+    "berth_hours": 124.4,
+    "arrival": "2026-11-19T15:03:55.315125+00:00",
+    "departure": "2026-11-28T17:54:17.641037+00:00"
+  },
+  {
+    "vessel": "DH BLOSSOMING",
+    "agent": "COMANAV",
+    "port": "Dakhla",
+    "anchorage_hours": 51.9,
+    "berth_hours": 23.3,
+    "arrival": "2026-11-23T13:27:55.595574+00:00",
+    "departure": "2026-11-28T17:54:17.641037+00:00"
+  },
+  {
+    "vessel": "DH BLOSSOMING",
+    "agent": "COMANAV",
+    "port": "Dakhla",
+    "anchorage_hours": 0.0,
+    "berth_hours": 0.0,
+    "arrival": "2026-11-28T17:54:17.641037+00:00",
+    "departure": "2026-11-28T23:16:25.746283+00:00"
+  },
+  {
+    "vessel": "SUURHUSEN.S",
+    "agent": "GLOBE MARINE",
+    "port": "Laâyoune",
+    "anchorage_hours": 0.0,
+    "berth_hours": 0.0,
+    "arrival": "2026-11-28T17:54:17.641037+00:00",
+    "departure": "2026-11-28T23:16:25.746283+00:00"
+  },
+  {
+    "vessel": "BWEK MALTA",
+    "agent": "COMANAV",
+    "port": "Laâyoune",
+    "anchorage_hours": 57.6,
+    "berth_hours": 18.3,
+    "arrival": "2026-11-19T15:03:55.315125+00:00",
+    "departure": "2026-12-01T21:48:12.079795+00:00"
   }
 ]
