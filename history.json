@@ -7693,5 +7693,320 @@
     "berth_hours": 18.3,
     "arrival": "2026-11-19T15:03:55.315125+00:00",
     "departure": "2026-12-01T21:48:12.079795+00:00"
+  },
+  {
+    "vessel": "CHALLAH",
+    "agent": "COMANAV",
+    "port": "Laâyoune",
+    "anchorage_hours": 37.8,
+    "berth_hours": 25.8,
+    "arrival": "2026-11-22T22:39:34.422804+00:00",
+    "departure": "2026-12-03T18:58:45.341398+00:00"
+  },
+  {
+    "vessel": "NIKOLAY TELENKOV",
+    "agent": "SOTRANOS",
+    "port": "Dakhla",
+    "anchorage_hours": 0.0,
+    "berth_hours": 0.0,
+    "arrival": "2026-12-02T17:13:01.465409+00:00",
+    "departure": "2026-12-03T18:58:45.341398+00:00"
+  },
+  {
+    "vessel": "RIX ONYX",
+    "agent": "SOCONAV",
+    "port": "Laâyoune",
+    "anchorage_hours": 45.2,
+    "berth_hours": 23.6,
+    "arrival": "2026-11-28T01:45:08.826521+00:00",
+    "departure": "2026-12-04T18:37:23.908514+00:00"
+  },
+  {
+    "vessel": "APOLO ED",
+    "agent": "COMANAV",
+    "port": "Laâyoune",
+    "anchorage_hours": 0.0,
+    "berth_hours": 23.6,
+    "arrival": "2026-12-01T21:48:12.079795+00:00",
+    "departure": "2026-12-04T18:37:23.908514+00:00"
+  },
+  {
+    "vessel": "MAIRONIS",
+    "agent": "MADES DE PECHE",
+    "port": "Dakhla",
+    "anchorage_hours": 92.8,
+    "berth_hours": 0.0,
+    "arrival": "2026-12-01T21:48:12.079795+00:00",
+    "departure": "2026-12-05T18:34:38.834508+00:00"
+  },
+  {
+    "vessel": "KALYMNOS",
+    "agent": "SOCONAV",
+    "port": "Laâyoune",
+    "anchorage_hours": 45.2,
+    "berth_hours": 70.4,
+    "arrival": "2026-11-29T03:52:16.714159+00:00",
+    "departure": "2026-12-06T17:23:03.820115+00:00"
+  },
+  {
+    "vessel": "ARGAN",
+    "agent": "SOCONAV SARL",
+    "port": "Dakhla",
+    "anchorage_hours": 24.0,
+    "berth_hours": 22.8,
+    "arrival": "2026-12-01T21:48:12.079795+00:00",
+    "departure": "2026-12-06T17:23:03.820115+00:00"
+  },
+  {
+    "vessel": "ARGAN",
+    "agent": "SOCONAV SARL",
+    "port": "Dakhla",
+    "anchorage_hours": 0.0,
+    "berth_hours": 0.0,
+    "arrival": "2026-12-06T17:23:03.820115+00:00",
+    "departure": "2026-12-06T23:30:40.619012+00:00"
+  },
+  {
+    "vessel": "KALYMNOS",
+    "agent": "SOCONAV",
+    "port": "Laâyoune",
+    "anchorage_hours": 0.0,
+    "berth_hours": 0.0,
+    "arrival": "2026-12-06T17:23:03.820115+00:00",
+    "departure": "2026-12-06T23:30:40.619012+00:00"
+  },
+  {
+    "vessel": "PANAREA MM1",
+    "agent": "SOCONAV",
+    "port": "Laâyoune",
+    "anchorage_hours": 0.0,
+    "berth_hours": 24.8,
+    "arrival": "2026-12-01T21:48:12.079795+00:00",
+    "departure": "2026-12-07T18:11:35.764186+00:00"
+  },
+  {
+    "vessel": "EPIC BORACAY",
+    "agent": "COMANAV",
+    "port": "Laâyoune",
+    "anchorage_hours": 173.5,
+    "berth_hours": 47.4,
+    "arrival": "2026-11-24T01:07:29.735238+00:00",
+    "departure": "2026-12-12T23:49:52.594201+00:00"
+  },
+  {
+    "vessel": "MAYOURY",
+    "agent": "SOCONAV",
+    "port": "Laâyoune",
+    "anchorage_hours": 78.1,
+    "berth_hours": 42.5,
+    "arrival": "2026-12-05T18:34:38.834508+00:00",
+    "departure": "2026-12-14T18:21:06.516598+00:00"
+  },
+  {
+    "vessel": "CHALLAH",
+    "agent": "SOCONAV SARL",
+    "port": "Dakhla",
+    "anchorage_hours": 15.3,
+    "berth_hours": 15.8,
+    "arrival": "2026-12-09T17:44:00.566669+00:00",
+    "departure": "2026-12-14T18:21:06.516598+00:00"
+  },
+  {
+    "vessel": "ARDENZA",
+    "agent": "COMANAV",
+    "port": "Laâyoune",
+    "anchorage_hours": 0.0,
+    "berth_hours": 0.0,
+    "arrival": "2026-12-16T18:11:04.278274+00:00",
+    "departure": "2026-12-17T18:47:48.069493+00:00"
+  },
+  {
+    "vessel": "ARDENZA",
+    "agent": "COMANAV",
+    "port": "Laâyoune",
+    "anchorage_hours": 0.0,
+    "berth_hours": 0.0,
+    "arrival": "2026-12-17T18:47:48.069493+00:00",
+    "departure": "2026-12-17T22:38:22.988577+00:00"
+  },
+  {
+    "vessel": "IGNATIOS XX",
+    "agent": "GLOBE MARINE",
+    "port": "Laâyoune",
+    "anchorage_hours": 0.0,
+    "berth_hours": 0.0,
+    "arrival": "2026-12-11T00:28:48.811440+00:00",
+    "departure": "2026-12-18T19:26:44.048515+00:00"
+  },
+  {
+    "vessel": "PROTUG 89",
+    "agent": "GLOBE MARINE",
+    "port": "Laâyoune",
+    "anchorage_hours": 0.0,
+    "berth_hours": 0.0,
+    "arrival": "2026-12-12T23:49:52.594201+00:00",
+    "departure": "2026-12-18T19:26:44.048515+00:00"
+  },
+  {
+    "vessel": "PROTUG 89",
+    "agent": "GLOBE MARINE",
+    "port": "Laâyoune",
+    "anchorage_hours": 0.0,
+    "berth_hours": 0.0,
+    "arrival": "2026-12-18T19:26:44.048515+00:00",
+    "departure": "2026-12-18T22:58:15.837516+00:00"
+  },
+  {
+    "vessel": "IGNATIOS XX",
+    "agent": "GLOBE MARINE",
+    "port": "Laâyoune",
+    "anchorage_hours": 0.0,
+    "berth_hours": 0.0,
+    "arrival": "2026-12-18T19:26:44.048515+00:00",
+    "departure": "2026-12-18T22:58:15.837516+00:00"
+  },
+  {
+    "vessel": "RIX ONYX",
+    "agent": "SOCONAV",
+    "port": "Laâyoune",
+    "anchorage_hours": 22.8,
+    "berth_hours": 98.0,
+    "arrival": "2026-12-16T07:04:43.540095+00:00",
+    "departure": "2026-12-23T15:26:41.713679+00:00"
+  },
+  {
+    "vessel": "RIX ONYX",
+    "agent": "SOCONAV",
+    "port": "Laâyoune",
+    "anchorage_hours": 0.0,
+    "berth_hours": 0.0,
+    "arrival": "2026-12-23T15:26:41.713679+00:00",
+    "departure": "2026-12-23T20:50:35.553819+00:00"
+  },
+  {
+    "vessel": "HOPE",
+    "agent": "GLOBE MARINE",
+    "port": "Laâyoune",
+    "anchorage_hours": 173.2,
+    "berth_hours": 130.9,
+    "arrival": "2026-12-11T15:36:02.928228+00:00",
+    "departure": "2026-12-24T07:39:16.819251+00:00"
+  },
+  {
+    "vessel": "ARGAN",
+    "agent": "SOCONAV",
+    "port": "Laâyoune",
+    "anchorage_hours": 45.4,
+    "berth_hours": 23.9,
+    "arrival": "2026-12-16T07:04:43.540095+00:00",
+    "departure": "2026-12-24T15:20:11.609533+00:00"
+  },
+  {
+    "vessel": "HOPE",
+    "agent": "GLOBE MARINE",
+    "port": "Laâyoune",
+    "anchorage_hours": 0.0,
+    "berth_hours": 0.0,
+    "arrival": "2026-12-24T07:39:16.819251+00:00",
+    "departure": "2026-12-24T15:20:11.609533+00:00"
+  },
+  {
+    "vessel": "ARGAN",
+    "agent": "SOCONAV",
+    "port": "Laâyoune",
+    "anchorage_hours": 0.0,
+    "berth_hours": 0.0,
+    "arrival": "2026-12-24T15:20:11.609533+00:00",
+    "departure": "2026-12-24T20:45:40.885078+00:00"
+  },
+  {
+    "vessel": "HOPE",
+    "agent": "GLOBE MARINE",
+    "port": "Laâyoune",
+    "anchorage_hours": 0.0,
+    "berth_hours": 0.0,
+    "arrival": "2026-12-24T15:20:11.609533+00:00",
+    "departure": "2026-12-24T20:45:40.885078+00:00"
+  },
+  {
+    "vessel": "MED SERHAT",
+    "agent": "SOCONAV",
+    "port": "Laâyoune",
+    "anchorage_hours": 95.8,
+    "berth_hours": 24.1,
+    "arrival": "2026-12-15T14:16:54.417802+00:00",
+    "departure": "2026-12-25T15:25:02.370591+00:00"
+  },
+  {
+    "vessel": "MED SERHAT",
+    "agent": "SOCONAV",
+    "port": "Laâyoune",
+    "anchorage_hours": 0.0,
+    "berth_hours": 0.0,
+    "arrival": "2026-12-25T15:25:02.370591+00:00",
+    "departure": "2026-12-25T20:44:10.003972+00:00"
+  },
+  {
+    "vessel": "GAS EXELERO",
+    "agent": "COMANAV",
+    "port": "Laâyoune",
+    "anchorage_hours": 93.4,
+    "berth_hours": 31.2,
+    "arrival": "2026-12-14T18:21:06.516598+00:00",
+    "departure": "2026-12-26T22:35:03.809484+00:00"
+  },
+  {
+    "vessel": "RIX TERRA",
+    "agent": "SOCONAV SARL",
+    "port": "Dakhla",
+    "anchorage_hours": 0.0,
+    "berth_hours": 0.0,
+    "arrival": "2026-12-26T18:37:06.827520+00:00",
+    "departure": "2026-12-26T22:35:03.809484+00:00"
+  },
+  {
+    "vessel": "RIX ONYX",
+    "agent": "SOCONAV",
+    "port": "Laâyoune",
+    "anchorage_hours": 17.5,
+    "berth_hours": 48.6,
+    "arrival": "2026-12-26T13:56:00.869484+00:00",
+    "departure": "2026-12-30T18:37:41.074458+00:00"
+  },
+  {
+    "vessel": "FRIO GALICIA",
+    "agent": "SOTRANOS",
+    "port": "Dakhla",
+    "anchorage_hours": 150.1,
+    "berth_hours": 0.0,
+    "arrival": "2026-12-23T20:50:35.553819+00:00",
+    "departure": "2026-12-31T21:28:33.539016+00:00"
+  },
+  {
+    "vessel": "COBALT ORCA",
+    "agent": "SOCONAV SARL",
+    "port": "Dakhla",
+    "anchorage_hours": 0.0,
+    "berth_hours": 75.5,
+    "arrival": "2026-12-24T15:20:11.609533+00:00",
+    "departure": "2026-12-31T21:28:33.539016+00:00"
+  },
+  {
+    "vessel": "COBALT ORCA",
+    "agent": "SOCONAV SARL",
+    "port": "Dakhla",
+    "anchorage_hours": 0.0,
+    "berth_hours": 0.0,
+    "arrival": "2026-12-31T21:28:33.539016+00:00",
+    "departure": "2027-01-01T01:59:52.858261+00:00"
+  },
+  {
+    "vessel": "FRIO GALICIA",
+    "agent": "SOTRANOS",
+    "port": "Dakhla",
+    "anchorage_hours": 0.0,
+    "berth_hours": 0.0,
+    "arrival": "2026-12-31T21:28:33.539016+00:00",
+    "departure": "2027-01-01T01:59:52.858261+00:00"
   }
 ]
